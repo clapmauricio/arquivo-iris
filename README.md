@@ -2,10 +2,12 @@
 
 Cinco mistérios em Valverde para Windows 10 e Windows 11, jogados pelo
 teclado, com fala pelo leitor de tela e sons posicionais. Nas
-configurações dá para escolher andar com quatro setas ou com duas setas,
-girando o rumo, e ligar o som binaural para ouvir bipes, pessoas e
-objetos ao redor da cabeça com fone de ouvido. As duas escolhas são
-separadas, e o padrão é quatro setas com binaural desligado. Você joga com a
+configurações, uma lista única em que cima e baixo escolhem o item e
+esquerda e direita ajustam no lugar, dá para escolher andar com quatro
+setas ou com duas setas, girando o rumo, e ligar o som binaural para
+ouvir bipes, pessoas e objetos ao redor da cabeça com fone de ouvido. As
+duas escolhas são separadas, e o padrão é quatro setas com binaural
+desligado. Você joga com a
 detetive Iris Fontes, ao lado do inspetor Caio Brandão: explore locais,
 converse, examine objetos, reúna evidências, busque no diário pelo que
 você já conhece e apresente a acusação. Cada
