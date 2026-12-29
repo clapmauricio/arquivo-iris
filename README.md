@@ -1,10 +1,11 @@
 # Arquivo Iris
 
-Cinco mistérios em Valverde para Windows 10 e Windows 11, jogados pelo
+Seis mistérios em Valverde para Windows 10 e Windows 11, jogados pelo
 teclado, com fala pelo leitor de tela e sons posicionais. Nas
 configurações, uma lista única em que cima e baixo escolhem o item e
 esquerda e direita ajustam no lugar, dá para escolher andar com quatro
-setas ou com duas setas, girando o rumo, e ligar o som binaural para
+setas ou com duas setas, girando o rumo e andando de lado com Control
+junto das setas laterais, e ligar o som binaural para
 ouvir bipes, pessoas e objetos ao redor da cabeça com fone de ouvido. As
 duas escolhas são separadas, e o padrão é quatro setas com binaural
 desligado. Você joga com a
@@ -30,13 +31,19 @@ Idealizado por Maurício Silva.
    para o público. Iris e Caio ouvem feirantes, funcionários e
    frequentadores, examinam os boxes e as áreas de serviço e comparam os
    horários que cada pessoa informa.
-5. **O Caso do Bolo Fugitivo** — comédia em uma festa no sítio, atrás do
+5. **Depois do Último Sinal** — na manhã da feira de ciências do Colégio
+   Aurora, o professor de química Renato Sales é encontrado morto no
+   laboratório, e a escola anuncia acidente antes de a perícia terminar.
+   Três alunos ficaram até tarde na véspera, disputando bolsas internas.
+   Iris e Caio investigam com a delegada Paula Ferraz.
+6. **O Caso do Bolo Fugitivo** — comédia em uma festa no sítio, atrás do
    bolo desaparecido, com os personagens dos casos anteriores.
 
-Cada mistério de investigação concluído libera o seguinte, e os quatro
-concluídos liberam o caso do bolo. Quem quiser começar por um mistério
+Cada mistério de investigação concluído libera o seguinte, e os cinco
+concluídos liberam o caso do bolo. Quem já tinha o caso do bolo liberado
+antes desta versão continua com ele liberado. Quem quiser começar por um mistério
 bloqueado sem jogar o anterior pode responder à pergunta de segurança do
-jogo; a pista está no manual, na seção de créditos. Os quatro mistérios
+jogo; a pista está no manual, na seção de créditos. Os cinco mistérios
 de investigação têm os níveis extremamente fácil, fácil e normal, quatro
 finais cada um e um fliperama com dois minijogos.
 
