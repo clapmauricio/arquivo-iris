@@ -1,10 +1,16 @@
 # Arquivo Iris
 
-Quatro mistérios de investigação para Windows 10 e Windows 11, jogados
-pelo teclado, com fala pelo leitor de tela e sons posicionais. Você joga
-com a detetive Iris Fontes, ao lado do inspetor Caio Brandão, na cidade
-de Valverde: explore locais, converse, examine objetos, reúna evidências
-e apresente a acusação.
+Cinco mistérios em Valverde para Windows 10 e Windows 11, jogados pelo
+teclado, com fala pelo leitor de tela e sons posicionais. Nas
+configurações dá para escolher andar com quatro setas ou com duas setas,
+girando o rumo, e ligar o som binaural para ouvir bipes, pessoas e
+objetos ao redor da cabeça com fone de ouvido. As duas escolhas são
+separadas, e o padrão é quatro setas com binaural desligado. Você joga com a
+detetive Iris Fontes, ao lado do inspetor Caio Brandão: explore locais,
+converse, examine objetos, reúna evidências, busque no diário pelo que
+você já conhece e apresente a acusação. Cada
+mistério também pode ser jogado como história interativa, no estilo de um
+livro-jogo, com escolhas e consequências.
 
 Idealizado por Maurício Silva.
 
@@ -17,12 +23,28 @@ Idealizado por Maurício Silva.
 3. **Todo Mundo Viu no Edifício Girassol em Valverde** — depois de uma
    festa de Natal e de uma falta de energia, uma moradora é encontrada
    na piscina do condomínio.
-4. **O Caso do Bolo Fugitivo** — comédia em uma festa no sítio, atrás do
-   bolo desaparecido.
+4. **A Feira em Silêncio** — Heitor Vasques, presidente da associação
+   dos feirantes, é encontrado morto no Mercado Municipal, ainda fechado
+   para o público. Iris e Caio ouvem feirantes, funcionários e
+   frequentadores, examinam os boxes e as áreas de serviço e comparam os
+   horários que cada pessoa informa.
+5. **O Caso do Bolo Fugitivo** — comédia em uma festa no sítio, atrás do
+   bolo desaparecido, com os personagens dos casos anteriores.
 
-Cada mistério concluído libera o seguinte. Os três mistérios de
-investigação têm os níveis extremamente fácil, fácil e normal, quatro
+Cada mistério de investigação concluído libera o seguinte, e os quatro
+concluídos liberam o caso do bolo. Quem quiser começar por um mistério
+bloqueado sem jogar o anterior pode responder à pergunta de segurança do
+jogo; a pista está no manual, na seção de créditos. Os quatro mistérios
+de investigação têm os níveis extremamente fácil, fácil e normal, quatro
 finais cada um e um fliperama com dois minijogos.
+
+## Idiomas
+
+Português, inglês, espanhol, francês, alemão e italiano, na interface,
+nos mistérios, na ajuda e no manual, com um arquivo por idioma na pasta
+docs. Na primeira abertura, o jogo fala só o nome do idioma sugerido pelo
+computador e espera a escolha. A troca de idioma vale na hora e não mexe
+nos jogos salvos.
 
 ## Como baixar e jogar
 
@@ -37,13 +59,14 @@ precisa de conta no GitHub para baixar.
 
 O jogo é portátil e não pede instalação. Abra o NVDA antes do jogo para
 ouvir a fala pelo leitor de tela; sem leitor em execução, o jogo usa uma
-voz do Windows. O arquivo LEIA-ME.html, dentro da pasta do jogo, explica
-menus, teclas, níveis, saves, configurações e atualização.
+voz do Windows. O manual do seu idioma, na pasta docs, explica menus,
+teclas, níveis, história interativa, saves, configurações e atualização.
 
 ## Atualização
 
 Ao abrir, o jogo verifica neste repositório se existe uma versão nova.
-Havendo versão nova, ele pergunta antes de baixar qualquer arquivo.
+Havendo versão nova, ele pergunta em menu Sim ou Não, com o foco no Não,
+antes de baixar qualquer arquivo.
 Aceitando, ele baixa o ZIP da release, confere o arquivo, troca os
 arquivos do jogo preservando a pasta saves e as configurações, e reabre
 já atualizado. Sem internet, o jogo abre normalmente.
